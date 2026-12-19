@@ -56,7 +56,7 @@ body {
 
   .bg-fur {
     @apply bg-[url('/furOptimized.jpg')];
-    @apply bg-[url('/vacation.png')];
+    @apply bg-[url('/xmas.jpeg')];
     background-size: 500px cover;
     /*background-repeat: no-repeat;*/
     /*background-position: center top;*/
