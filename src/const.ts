@@ -22,3 +22,5 @@ export const Question: IQuestion = {
   answer: '',
   active: true
 }
+
+export const SNOWFLAKES_KEY = 'snowflakes'

@@ -7,16 +7,25 @@ import { Modal } from '@/components/modal'
 import { Timer } from '@/components/timer'
 
 const random = [
+  { code: 'QHfTyNQt4sk', start: 11 }, // Xmas
+  { code: 'n9tWfOudupE', start: 1 }, // Xmas
+  { code: 'gfF8jzBVWvM', start: 3000 }, // Fred 2026
+  { code: 'cVGJWZVFna4', start: 20 }, // xmas mashup 2026
+  { code: 'iJq-Ln2D_gk', start: 1 } // xmas mashup 2026
+  // ##########
+
   // { code: 'GEsU4IcUh2o', start: 0 } // 2025 mashup
   // { code: 'RLn5qNngGn4', start: 71 } // domingo
   // { code: 'OcKMvf6PCgg', start: 0 } // 2025 mashup
   // { code: 'vD479G8PvCQ', start: 17 } // 2025 mashup
-  { code: 'knqGVAqSWxg', start: 132 }, // 2025 mashup
-  { code: 'nZeti_YyjrQ', start: 26 }, // 2025 mashup
-  { code: 'kfcBUw4zU8o', start: 444 }, // 2025 mashup
-  // { code: 'LtdJx-R_nC4', start: 0 }, // 2025 mashup
+  // ##########
+
+  // { code: 'knqGVAqSWxg', start: 132 }, // 2025 mashup
+  // { code: 'nZeti_YyjrQ', start: 26 }, // 2025 mashup
+  // { code: 'kfcBUw4zU8o', start: 444 }, // 2025 mashup
+  // { code: 'uhzy7JaU2Zc', start: 0 } // LIPS
   // { code: '3tmd-ClpJxA', start: 36 }, // Taylor
-  { code: 'uhzy7JaU2Zc', start: 0 } // LIPS
+  // { code: 'LtdJx-R_nC4', start: 0 }, // 2025 mashup
   // { code: 'e4whRXxnF4Q', start: 0 } // compilation 1
   // { code: 'e_7m23pgqK4', start: 0 } // compilatoin 2
 ] as const
